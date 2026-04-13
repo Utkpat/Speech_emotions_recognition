@@ -1,0 +1,6 @@
+/data
+data
+.gradio
+.gradio/
+_pycache
+_pycache/
