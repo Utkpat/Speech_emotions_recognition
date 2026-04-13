@@ -3,6 +3,9 @@
 A deep-learning pipeline that identifies **8 human emotions** from speech signals using a hybrid **Conv1D + Bidirectional LSTM** architecture trained on the [RAVDESS](https://zenodo.org/record/1188976) dataset.
 
 ---
+## Screenshot  
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e7a8f68d-b6ea-4ef6-8c6a-3fc13bf485c2" />
+
 
 ## 🚀 Quick Start (One-Command Setup)
 
